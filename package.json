@@ -1,10 +1,10 @@
 {
-  "name": "daiso",
+  "name": "@iflow-mcp/hmmhmmhm-daiso",
   "version": "1.0.4",
   "description": "Daiso MCP Server for mobile access via Cloudflare Workers",
   "main": "dist/index.js",
   "bin": {
-    "daiso": "dist/bin.js"
+    "iflow-mcp-hmmhmmhm-daiso": "dist/bin.js"
   },
   "files": [
     "dist",
@@ -56,7 +56,7 @@
     "url": "https://github.com/hmmhmmhm/daiso-mcp/issues"
   },
   "engines": {
-    "node": ">=20 <21"
+    "node": ">=20"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20250110.0",
